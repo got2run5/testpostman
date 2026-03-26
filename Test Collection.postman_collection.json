@@ -1,0 +1,18 @@
+{
+  "info": {
+    "_postman_id": "4acd759d-c710-45fd-86ac-bcfaf3c2fe4b",
+    "name": "Test Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "15417653"
+  },
+  "item": [
+    {
+      "name": "Dog Breeds",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
