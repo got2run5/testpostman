@@ -1,6 +1,6 @@
 {
   "info": {
-    "_postman_id": "4acd759d-c710-45fd-86ac-bcfaf3c2fe4b",
+    "_postman_id": "82d0c6cc-303b-4295-81a7-fff72f70d1d9",
     "name": "Test Collection",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
     "_exporter_id": "15417653"
@@ -10,7 +10,37 @@
       "name": "Dog Breeds",
       "request": {
         "method": "GET",
-        "header": []
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Dog Facts",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://dogapi.dog/api/v2/facts?limit=1",
+          "protocol": "https",
+          "host": [
+            "dogapi",
+            "dog"
+          ],
+          "path": [
+            "api",
+            "v2",
+            "facts"
+          ],
+          "query": [
+            {
+              "key": "limit",
+              "value": "1"
+            }
+          ]
+        }
       },
       "response": []
     }
