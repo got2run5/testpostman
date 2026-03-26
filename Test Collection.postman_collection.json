@@ -1,6 +1,6 @@
 {
   "info": {
-    "_postman_id": "74198ec0-98d0-415f-92ee-76a2311c7804",
+    "_postman_id": "82d0c6cc-303b-4295-81a7-fff72f70d1d9",
     "name": "Test Collection",
     "description": "Groups",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
@@ -14,6 +14,33 @@
         "header": [],
         "url": {
           "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Dog Facts",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://dogapi.dog/api/v2/facts?limit=1",
+          "protocol": "https",
+          "host": [
+            "dogapi",
+            "dog"
+          ],
+          "path": [
+            "api",
+            "v2",
+            "facts"
+          ],
+          "query": [
+            {
+              "key": "limit",
+              "value": "1"
+            }
+          ]
         }
       },
       "response": []
