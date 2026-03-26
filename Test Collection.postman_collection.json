@@ -2,8 +2,9 @@
   "info": {
     "_postman_id": "82d0c6cc-303b-4295-81a7-fff72f70d1d9",
     "name": "Test Collection",
+    "description": "Groups",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
-    "_exporter_id": "15417653"
+    "_exporter_id": "14415852"
   },
   "item": [
     {
@@ -38,6 +39,39 @@
             {
               "key": "limit",
               "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Dog Groups",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://dogapi.dog/api/v2/groups?page[number]=1&page[size]=100",
+          "protocol": "https",
+          "host": [
+            "dogapi",
+            "dog"
+          ],
+          "path": [
+            "api",
+            "v2",
+            "groups"
+          ],
+          "query": [
+            {
+              "key": "page[number]",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "page[size]",
+              "value": "100",
+              "type": "text"
             }
           ]
         }
